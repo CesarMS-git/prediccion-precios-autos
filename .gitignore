@@ -1,0 +1,22 @@
+# Entorno virtual local
+venv/
+env/
+
+# IGNORAR MI CLAVE DE LA API DE GOOGLE GEMINI (SÚPER IMPORTANTE)
+# El archivo exacto donde la tengo guardada es: .streamlit/secrets.toml
+# Si el profesor o alguien baja este proyecto de GitHub, tiene que crear su propia carpeta 
+# oculta llamada ".streamlit" en la raíz del proyecto, y adentro de esa carpeta 
+# tiene que crear un archivo que se llame "secrets.toml" que contenga la línea:
+# GEMINI_API_KEY = "su_clave_de_google_ai_aqui"
+.streamlit/
+.env
+
+# Archivos temporales extraños que Python genera automático al correr scripts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Archivos sistema
+.DS_Store
+Thumbs.db
